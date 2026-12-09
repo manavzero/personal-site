@@ -1,7 +1,7 @@
 /* ---------------------------------------------------------------------
  * GITHUB CONTRIBUTION GRAPH (CIRCLES + COUNTS + NEW REPO MARKERS)
  * ------------------------------------------------------------------- */
-const GITHUB_USER = 'manavgpt';
+const GITHUB_USER = 'manavzero';
 const CACHE_KEY = `gh_contrib_${GITHUB_USER}_v2`;
 const CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutes
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];

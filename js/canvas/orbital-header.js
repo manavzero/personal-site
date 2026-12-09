@@ -56,7 +56,7 @@ export function initOrbitalHeader() {
 
         // Reuse github-graph.js sessionStorage cache (zero extra API calls)
         try {
-            const raw = sessionStorage.getItem('gh_contrib_manavgpt_v2');
+            const raw = sessionStorage.getItem('gh_contrib_manavzero_v2');
             if (raw) {
                 const parsed = JSON.parse(raw);
                 if (typeof parsed.total === 'number') {
